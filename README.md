@@ -393,9 +393,18 @@ Figma
 '''
 
 ## OUTPUT:
+![alt text](Untitled.png)
+
+Page 1
+![alt text](<Screenshot (98).png>)
+
+Page 2
+![alt text](<Screenshot (99).png>)
+
+Page 3
+![alt text](<Screenshot (100).png>)
 
 
-![alt text](<Screenshot 2025-10-09 073610.png>)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration is completed successfully.
